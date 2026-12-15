@@ -15,6 +15,7 @@ Este reporte usa el dataset `attitude` de R. Tiene `r nrow(attitude)` filas y `r
 El empleado con mejor calificación obtuvo `r max(attitude$rating)` puntos, 
 mientras que el peor obtuvo `r min(attitude$rating)`.
 
+
 **Resumen de Datos**
 
 Aquí vemos un resumen estadístico de todas las variables:
@@ -22,6 +23,21 @@ Aquí vemos un resumen estadístico de todas las variables:
 ```{r resumen, echo=FALSE}
 summary(attitude)
 ```
+
 La calificación promedio de los empleados es de `r round(mean(attitude$rating), 2)` puntos.
 
 
+**Distribución de Calificaciones**
+
+```{r grafico, echo=FALSE}
+hist(
+  attitude$rating,
+  main = "Distribución de calificaciones (rating)",
+  xlab = "Calificación",
+  ylab = "Frecuencia",
+  col = "steelblue",
+  border = "white"
+)
+```
+
+El histograma muestra cómo se distribuyen las calificaciones de los 30 empleados, concentrándose la mayoría en valores medios-altos.
