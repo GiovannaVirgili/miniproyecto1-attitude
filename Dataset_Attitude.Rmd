@@ -1,0 +1,27 @@
+---
+title: "Dataset Attitude"
+author: "Giovanna Virgili"
+date: "2026-08-20"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+**Introducción**
+
+Este reporte usa el dataset `attitude` de R. Tiene `r nrow(attitude)` filas y `r ncol(attitude)` columnas
+El empleado con mejor calificación obtuvo `r max(attitude$rating)` puntos, 
+mientras que el peor obtuvo `r min(attitude$rating)`.
+
+**Resumen de Datos**
+
+Aquí vemos un resumen estadístico de todas las variables:
+
+```{r resumen, echo=FALSE}
+summary(attitude)
+```
+La calificación promedio de los empleados es de `r round(mean(attitude$rating), 2)` puntos.
+
+
