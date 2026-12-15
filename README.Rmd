@@ -1,0 +1,10 @@
+---
+title: "README incial"
+author: "Giovanna Virgili"
+date: "2026-12-15"
+output: html_document
+---
+
+**Miniproyecto 1 — Dataset Attitude**
+
+Repositorio del informe reproducible de la Semana 2.
